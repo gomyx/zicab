@@ -1,0 +1,5 @@
+{
+  "name": "zicab",
+  "version": "0.1.0",
+  "description": "zicab - schema hint for YAML documents, in TypeScript"
+}
